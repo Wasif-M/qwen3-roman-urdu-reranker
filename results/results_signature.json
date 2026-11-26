@@ -1,0 +1,14 @@
+{
+  "dataset_repo": "Mavkif/roman-urdu-msmarco-dataset",
+  "seed": 42,
+  "n_train_queries": 20000,
+  "n_val_queries": 100,
+  "n_test_queries": 1000,
+  "n_random_passages": 500000,
+  "rerank_depth": 100,
+  "max_len": 320,
+  "bm25_k1": 0.6,
+  "bm25_b": 0.8,
+  "instruction": "Given a web search query, retrieve relevant passages that answer the query",
+  "base_model": "Qwen/Qwen3-Reranker-0.6B"
+}

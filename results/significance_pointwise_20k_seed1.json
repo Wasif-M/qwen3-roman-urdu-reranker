@@ -1,0 +1,51 @@
+{
+  "ours": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, seed1, 20k queries)",
+  "run_tag": "pointwise_20k_seed1",
+  "comparisons": [
+    {
+      "baseline": "BM25 (k1=0.6, b=0.8)",
+      "queries": 1000,
+      "mean_gain_RR@10": 0.03720436507936507,
+      "ci95_low": 0.013869186507936506,
+      "ci95_high": 0.060170823412698395,
+      "p_value": 0.0018397615120963333,
+      "p_holm": 0.007359046048385333
+    },
+    {
+      "baseline": "Qwen3-Reranker-0.6B zero-shot",
+      "queries": 1000,
+      "mean_gain_RR@10": -0.00034563492063492164,
+      "ci95_low": -0.017872450396825397,
+      "ci95_high": 0.017295069444444425,
+      "p_value": 0.9693890851544061,
+      "p_holm": 0.9693890851544061
+    },
+    {
+      "baseline": "mT5-base reranker (Butt et al., 2025)",
+      "queries": 1000,
+      "mean_gain_RR@10": -0.11824722222222223,
+      "ci95_low": -0.1379691369047619,
+      "ci95_high": -0.10004171626984128,
+      "p_value": 1.495656896246177e-31,
+      "p_holm": 7.4782844812308855e-31
+    },
+    {
+      "baseline": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, 20k queries)",
+      "queries": 1000,
+      "mean_gain_RR@10": -0.018309920634920637,
+      "ci95_low": -0.03003592261904762,
+      "ci95_high": -0.006873869047619053,
+      "p_value": 0.001843711669266898,
+      "p_holm": 0.007359046048385333
+    },
+    {
+      "baseline": "Qwen3-Reranker-0.6B + LoRA (ranking loss, 20k queries)",
+      "queries": 1000,
+      "mean_gain_RR@10": 0.007770634920634921,
+      "ci95_low": -0.004892321428571429,
+      "ci95_high": 0.020216577380952373,
+      "p_value": 0.2285651059537481,
+      "p_holm": 0.4571302119074962
+    }
+  ]
+}

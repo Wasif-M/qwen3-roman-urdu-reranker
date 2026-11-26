@@ -1,0 +1,272 @@
+[
+  {
+    "system": "BM25 (k1=0.6, b=0.8)",
+    "depth": 30,
+    "MRR@10": 0.2376,
+    "Recall@10": 0.3475,
+    "NDCG@10": 0.261,
+    "MAP@10": 0.2315,
+    "P@10": 0.0373
+  },
+  {
+    "system": "BM25 (k1=0.6, b=0.8)",
+    "depth": 50,
+    "MRR@10": 0.2376,
+    "Recall@10": 0.3475,
+    "NDCG@10": 0.261,
+    "MAP@10": 0.2315,
+    "P@10": 0.0373
+  },
+  {
+    "system": "BM25 (k1=0.6, b=0.8)",
+    "depth": 100,
+    "MRR@10": 0.2376,
+    "Recall@10": 0.3475,
+    "NDCG@10": 0.261,
+    "MAP@10": 0.2315,
+    "P@10": 0.0373
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B zero-shot",
+    "depth": 30,
+    "MRR@10": 0.2644,
+    "Recall@10": 0.3862,
+    "NDCG@10": 0.2912,
+    "MAP@10": 0.2584,
+    "P@10": 0.0414
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B zero-shot",
+    "depth": 50,
+    "MRR@10": 0.2698,
+    "Recall@10": 0.4032,
+    "NDCG@10": 0.2991,
+    "MAP@10": 0.2635,
+    "P@10": 0.0431
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B zero-shot",
+    "depth": 100,
+    "MRR@10": 0.2752,
+    "Recall@10": 0.4118,
+    "NDCG@10": 0.3048,
+    "MAP@10": 0.2683,
+    "P@10": 0.044
+  },
+  {
+    "system": "mT5-base reranker (Butt et al., 2025)",
+    "depth": 30,
+    "MRR@10": 0.3532,
+    "Recall@10": 0.4228,
+    "NDCG@10": 0.3669,
+    "MAP@10": 0.3463,
+    "P@10": 0.0453
+  },
+  {
+    "system": "mT5-base reranker (Butt et al., 2025)",
+    "depth": 50,
+    "MRR@10": 0.3702,
+    "Recall@10": 0.4627,
+    "NDCG@10": 0.3899,
+    "MAP@10": 0.364,
+    "P@10": 0.0494
+  },
+  {
+    "system": "mT5-base reranker (Butt et al., 2025)",
+    "depth": 100,
+    "MRR@10": 0.3931,
+    "Recall@10": 0.4983,
+    "NDCG@10": 0.4153,
+    "MAP@10": 0.3856,
+    "P@10": 0.0532
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, 20k queries)",
+    "depth": 30,
+    "MRR@10": 0.3013,
+    "Recall@10": 0.399,
+    "NDCG@10": 0.3209,
+    "MAP@10": 0.293,
+    "P@10": 0.0426
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, 20k queries)",
+    "depth": 50,
+    "MRR@10": 0.3008,
+    "Recall@10": 0.4205,
+    "NDCG@10": 0.3264,
+    "MAP@10": 0.2939,
+    "P@10": 0.0447
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, 20k queries)",
+    "depth": 100,
+    "MRR@10": 0.2924,
+    "Recall@10": 0.425,
+    "NDCG@10": 0.3205,
+    "MAP@10": 0.2843,
+    "P@10": 0.0454
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (ranking loss, 20k queries)",
+    "depth": 30,
+    "MRR@10": 0.283,
+    "Recall@10": 0.39,
+    "NDCG@10": 0.3052,
+    "MAP@10": 0.2755,
+    "P@10": 0.0416
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (ranking loss, 20k queries)",
+    "depth": 50,
+    "MRR@10": 0.2826,
+    "Recall@10": 0.4085,
+    "NDCG@10": 0.3097,
+    "MAP@10": 0.2758,
+    "P@10": 0.0435
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (ranking loss, 20k queries)",
+    "depth": 100,
+    "MRR@10": 0.2662,
+    "Recall@10": 0.407,
+    "NDCG@10": 0.296,
+    "MAP@10": 0.2581,
+    "P@10": 0.0435
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, seed1, 20k queries)",
+    "depth": 30,
+    "MRR@10": 0.2821,
+    "Recall@10": 0.3982,
+    "NDCG@10": 0.3072,
+    "MAP@10": 0.2754,
+    "P@10": 0.0427
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, seed1, 20k queries)",
+    "depth": 50,
+    "MRR@10": 0.2853,
+    "Recall@10": 0.4123,
+    "NDCG@10": 0.3132,
+    "MAP@10": 0.279,
+    "P@10": 0.044
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, seed1, 20k queries)",
+    "depth": 100,
+    "MRR@10": 0.2749,
+    "Recall@10": 0.4303,
+    "NDCG@10": 0.3084,
+    "MAP@10": 0.2671,
+    "P@10": 0.046
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, seed2, 20k queries)",
+    "depth": 30,
+    "MRR@10": 0.2667,
+    "Recall@10": 0.3965,
+    "NDCG@10": 0.2949,
+    "MAP@10": 0.2601,
+    "P@10": 0.0423
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, seed2, 20k queries)",
+    "depth": 50,
+    "MRR@10": 0.2661,
+    "Recall@10": 0.4125,
+    "NDCG@10": 0.2983,
+    "MAP@10": 0.2602,
+    "P@10": 0.0438
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, seed2, 20k queries)",
+    "depth": 100,
+    "MRR@10": 0.2465,
+    "Recall@10": 0.4075,
+    "NDCG@10": 0.2819,
+    "MAP@10": 0.2399,
+    "P@10": 0.0433
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, negs100, 20k queries)",
+    "depth": 30,
+    "MRR@10": 0.3073,
+    "Recall@10": 0.4007,
+    "NDCG@10": 0.3265,
+    "MAP@10": 0.3,
+    "P@10": 0.0429
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, negs100, 20k queries)",
+    "depth": 50,
+    "MRR@10": 0.3159,
+    "Recall@10": 0.4243,
+    "NDCG@10": 0.3387,
+    "MAP@10": 0.3088,
+    "P@10": 0.0453
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, negs100, 20k queries)",
+    "depth": 100,
+    "MRR@10": 0.3216,
+    "Recall@10": 0.4467,
+    "NDCG@10": 0.3482,
+    "MAP@10": 0.3139,
+    "P@10": 0.0478
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, negs100, seed1, 20k queries)",
+    "depth": 30,
+    "MRR@10": 0.2882,
+    "Recall@10": 0.3945,
+    "NDCG@10": 0.3106,
+    "MAP@10": 0.281,
+    "P@10": 0.0421
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, negs100, seed1, 20k queries)",
+    "depth": 50,
+    "MRR@10": 0.2965,
+    "Recall@10": 0.419,
+    "NDCG@10": 0.3226,
+    "MAP@10": 0.2894,
+    "P@10": 0.0446
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, negs100, seed1, 20k queries)",
+    "depth": 100,
+    "MRR@10": 0.3051,
+    "Recall@10": 0.441,
+    "NDCG@10": 0.3339,
+    "MAP@10": 0.2973,
+    "P@10": 0.047
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, negs100, seed2, 20k queries)",
+    "depth": 30,
+    "MRR@10": 0.2896,
+    "Recall@10": 0.4032,
+    "NDCG@10": 0.3137,
+    "MAP@10": 0.2824,
+    "P@10": 0.0432
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, negs100, seed2, 20k queries)",
+    "depth": 50,
+    "MRR@10": 0.2978,
+    "Recall@10": 0.4155,
+    "NDCG@10": 0.3231,
+    "MAP@10": 0.2911,
+    "P@10": 0.0443
+  },
+  {
+    "system": "Qwen3-Reranker-0.6B + LoRA (pointwise loss, negs100, seed2, 20k queries)",
+    "depth": 100,
+    "MRR@10": 0.3032,
+    "Recall@10": 0.4315,
+    "NDCG@10": 0.33,
+    "MAP@10": 0.2947,
+    "P@10": 0.046
+  }
+]

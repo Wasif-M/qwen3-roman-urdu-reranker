@@ -1,0 +1,20 @@
+\begin{table}
+\caption{Reranking results on the Roman Urdu MS MARCO test sample (1,000 queries, BM25 top-100 reranked).}
+\label{tab:results}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & MRR@10 & Recall@10 & NDCG@10 & MAP@10 & P@10 & pairs/s \\
+\midrule
+BM25 (k1=0.6, b=0.8) & 0.2376 & 0.3475 & 0.2610 & 0.2315 & 0.0373 & -- \\
+Qwen3-Reranker-0.6B zero-shot & 0.2752 & 0.4118 & 0.3048 & 0.2683 & 0.0440 & 63.3557 \\
+mT5-base reranker (Butt et al., 2025) & 0.3931 & 0.4982 & 0.4153 & 0.3856 & 0.0532 & 268.3329 \\
+Qwen3-Reranker-0.6B + LoRA (pointwise loss, 20k queries) & 0.2932 & 0.4270 & 0.3215 & 0.2851 & 0.0456 & 63.6800 \\
+Qwen3-Reranker-0.6B + LoRA (ranking loss, 20k queries) & 0.2671 & 0.4060 & 0.2966 & 0.2590 & 0.0434 & 63.7502 \\
+Qwen3-Reranker-0.6B + LoRA (pointwise loss, seed1, 20k queries) & 0.2749 & 0.4302 & 0.3084 & 0.2671 & 0.0460 & 63.3366 \\
+Qwen3-Reranker-0.6B + LoRA (pointwise loss, seed2, 20k queries) & 0.2465 & 0.4075 & 0.2819 & 0.2399 & 0.0433 & 63.2673 \\
+Qwen3-Reranker-0.6B + LoRA (pointwise loss, negs100, 20k queries) & 0.3216 & 0.4468 & 0.3482 & 0.3139 & 0.0478 & 63.1510 \\
+Qwen3-Reranker-0.6B + LoRA (pointwise loss, negs100, seed1, 20k queries) & 0.3051 & 0.4410 & 0.3339 & 0.2973 & 0.0470 & 63.1028 \\
+Qwen3-Reranker-0.6B + LoRA (pointwise loss, negs100, seed2, 20k queries) & 0.3032 & 0.4315 & 0.3300 & 0.2947 & 0.0460 & 63.0571 \\
+\bottomrule
+\end{tabular}
+\end{table}
