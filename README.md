@@ -1,6 +1,6 @@
 # Qwen3 Roman Urdu Reranker
 
-Fine-tuning [Qwen3-Reranker-0.6B](https://huggingface.co/Qwen/Qwen3-Reranker-0.6B) with LoRA to rerank Roman Urdu search results. This repo has the notebooks, ranked lists and per-query scores behind the paper. The trained weights are not included.
+Fine-tuning [Qwen3-Reranker-0.6B](https://huggingface.co/Qwen/Qwen3-Reranker-0.6B) with LoRA to rerank Roman Urdu search results. This repo has the notebooks, ranked lists and per-query scores behind the paper. The trained weights (the merged best model and the LoRA adapters of all seven runs) are on Hugging Face: [WasifMehmood/qwen3-roman-urdu-reranker](https://huggingface.co/WasifMehmood/qwen3-roman-urdu-reranker).
 
 ## Results
 
